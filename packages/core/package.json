@@ -1,0 +1,37 @@
+{
+  "name": "surfacecn",
+  "version": "0.0.1",
+  "description": "Dynamic surface & ink color engine built as a non-breaking upgrade for shadcn/ui tokens",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "verify:shadcn": "node ./scripts/verify-shadcn-sync.mjs"
+  },
+  "keywords": [
+    "shadcn",
+    "tailwind",
+    "oklch",
+    "design-tokens",
+    "color-system",
+    "surface"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/keithanlkk/surfacecn.git",
+    "directory": "packages/core"
+  }
+}
